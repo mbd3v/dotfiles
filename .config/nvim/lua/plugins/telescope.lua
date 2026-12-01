@@ -51,12 +51,12 @@ return {
                 desc = "Help tags",
             },
             {
-                "<leader>gi",
+                "gi",
                 "<cmd>Telescope lsp_implementations<cr>",
                 desc = "LSP implementations",
             },
             {
-                "<leader>gr",
+                "gr",
                 "<cmd>Telescope lsp_references<cr>",
                 desc = "LSP references",
             },

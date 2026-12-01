@@ -41,6 +41,14 @@ _G.enable_virtual_lines = false -- only works in neovim 0.11+
 
 
 
+-- desert gives Whitespace (via NonText) a grey bg, which paints every listchars tab
+vim.api.nvim_create_autocmd("ColorScheme", {
+    pattern = "desert",
+    callback = function()
+        vim.api.nvim_set_hl(0, "Whitespace", { fg = "#6dceeb", ctermfg = 81 })
+    end,
+})
+
 -- Set tab width = 2 spaces for JS/TS files
 vim.api.nvim_create_augroup("SetTwoSpaceIndent", { clear = true })
 vim.api.nvim_create_autocmd("FileType", {

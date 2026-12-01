@@ -75,6 +75,12 @@ if [ -d /usr/local/go ]; then
     export PATH=$PATH:/usr/local/go/bin
 fi
 
+# SDK installed by Android Studio
+if [ -d /home/$USER/Android/Sdk ]; then
+    export ANDROID_HOME=/home/$USER/Android/Sdk
+    export PATH=$PATH:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator
+fi
+
 if [ -d /home/$USER/go/bin ]; then
     export PATH=$PATH:/home/$USER/go/bin
 fi

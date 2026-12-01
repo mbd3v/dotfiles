@@ -25,6 +25,8 @@ local function pyright_lines(venv)
         "[tool.pyright]",
         'venvPath = "."',
         string.format('venv = "%s"', venv),
+        'reportMissingTypeStubs = true',
+        'pythonPlatform = "Linux"',
     }
 end
 

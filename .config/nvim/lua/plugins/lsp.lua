@@ -82,6 +82,7 @@ return {
                 })
 
                 require("config.vhdl_ls_toml")
+                require("config.kotlin_lsp").setup()
 
             end
             require("config.pyproject_toml")
@@ -159,7 +160,7 @@ return {
             end
 
             vim.keymap.set("n", "K",  _G.show_docs, {noremap = true, silent = true})
-            vim.keymap.set("n", "<leader>gd", vim.lsp.buf.definition, {noremap = true, silent = true})
+            vim.keymap.set("n", "gd", vim.lsp.buf.definition, {noremap = true, silent = true})
             vim.keymap.set('n', '<leader>gy', vim.lsp.buf.type_definition, {noremap = true, silent = true})
             vim.keymap.set('n', '<leader>ca', vim.lsp.buf.code_action, {noremap = true, silent = true})
             vim.keymap.set('n', '<leader>rn', vim.lsp.buf.rename, {noremap = true, silent = true})

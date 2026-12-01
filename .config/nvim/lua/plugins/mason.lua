@@ -3,7 +3,7 @@ local general_installed_lsps = {
     "pyright", "gopls", "tsc", "zls", "vimls",
     "glsl_analyzer", "rnix", "jdtls",
     "omnisharp", "bashls", "ansiblels", "svelte",
-    "texlab", "vhdl_ls"
+    "texlab", "vhdl_ls", "kotlin_lsp"
 }
 
 local is_nvim_011 = vim.fn.has('nvim-0.11') == 1
